@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Niraj Panchasara. I build software that scales, sees and thinks. Stops on the map: backends, live data, in-car apps, software that sees, and AI agents.">
+<style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;paint-order:stroke;stroke:#0E1B2C;stroke-width:7px;stroke-linejoin:round}.r{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 4s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.r{animation:none;stroke-dashoffset:0}}</style>
+<defs><clipPath id="c"><rect width="1200" height="440" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="440" fill="#0E1B2C"/>
+<g stroke="#1B3049" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-10 150H420L520 60H1210"/><path d="M200 460V240L300 -10"/><path d="M450 460L640 180V-10"/><path d="M-10 405H700L900 330H1210"/><path d="M930 460V120L1010 -10"/></g>
+<g stroke="#16283E" stroke-width="5" fill="none"><path d="M-10 250H1210M330 460V150M740 460V60M1120 460V-10M60 460V-10"/></g>
+<path d="M700 -10H1010V40L860 95H700Z" fill="#12302F"/><path d="M-10 330L150 385V460H-10Z" fill="#12302F"/>
+
+<text x="48" y="72" font-size="50" font-weight="700" fill="#F4F7FB">Niraj Panchasara</text><text x="50" y="110" font-size="28" fill="#9FC1E6">I build software that scales, sees and thinks.</text>
+<path d="M20 340 C60 330 80 305 110 300 S270 220 345 215 S480 300 560 300 S710 210 800 205 S960 285 1050 285 S1150 250 1190 235" fill="none" stroke="#0A1420" stroke-width="20" stroke-linecap="round"/><path class="r" d="M20 340 C60 330 80 305 110 300 S270 220 345 215 S480 300 560 300 S710 210 800 205 S960 285 1050 285 S1150 250 1190 235" fill="none" stroke="#3D8BFF" stroke-width="11" stroke-linecap="round"/>
+<circle cx="110" cy="300" r="13" fill="#F4F7FB" stroke="#0E1B2C" stroke-width="5"/>
+<circle cx="345" cy="215" r="13" fill="#F4F7FB" stroke="#0E1B2C" stroke-width="5"/>
+<circle cx="560" cy="300" r="13" fill="#F4F7FB" stroke="#0E1B2C" stroke-width="5"/>
+<circle cx="800" cy="205" r="13" fill="#F4F7FB" stroke="#0E1B2C" stroke-width="5"/>
+<circle cx="1050" cy="285" r="13" fill="#FFC24B" stroke="#0E1B2C" stroke-width="5"/>
+<g><path d="M17 0L-12 -12L-5 0L-12 12Z" fill="#FFFFFF" stroke="#0E1B2C" stroke-width="3" stroke-linejoin="round"/><animateMotion dur="14s" repeatCount="indefinite" rotate="auto" calcMode="linear" path="M20 340 C60 330 80 305 110 300 S270 220 345 215 S480 300 560 300 S710 210 800 205 S960 285 1050 285 S1150 250 1190 235"/></g>
+<g text-anchor="middle"><text x="140" y="358" font-size="30" font-weight="700" fill="#F4F7FB">Backends</text><text x="140" y="387" font-size="22" fill="#B7C9DD">fast when it's busy</text></g>
+<g text-anchor="middle"><text x="345" y="164" font-size="30" font-weight="700" fill="#F4F7FB">Live data</text><text x="345" y="193" font-size="22" fill="#B7C9DD">as it happens</text></g>
+<g text-anchor="middle"><text x="560" y="349" font-size="30" font-weight="700" fill="#F4F7FB">In-car apps</text><text x="560" y="378" font-size="22" fill="#B7C9DD">no laptop needed</text></g>
+<g text-anchor="middle"><text x="800" y="150" font-size="30" font-weight="700" fill="#F4F7FB">Software that sees</text><text x="800" y="179" font-size="22" fill="#B7C9DD">screens, maps, images</text></g>
+<g text-anchor="middle"><text x="1050" y="337" font-size="30" font-weight="700" fill="#FFC24B">AI agents</text><text x="1050" y="366" font-size="22" fill="#B7C9DD">read, decide, do</text></g>
+</g></svg>
